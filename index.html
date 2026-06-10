@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Portfolio</title>
+    <meta
+      name="description"
+      content="A modern personal portfolio website with glassmorphism, parallax, and animated sections."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="hero-panel glass-card">
+        <nav class="topbar">
+          <a class="brand" href="#home">Georgy George</a>
+          <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+
+        <section id="home" class="hero-grid reveal">
+          <div class="hero-copy">
+            <p class="eyebrow">Portfolio • Game Developer • Ethical Hacker</p>
+            <h1>Building immersive worlds, smart systems, and secure digital ideas.</h1>
+            <p class="lede">
+              I am a student and developer who loves crafting gameplay, exploring security, and turning
+              creative concepts into polished digital experiences.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View work</a>
+              <a class="btn btn-secondary" href="#contact">Let’s talk</a>
+            </div>
+            <ul class="mini-stats">
+              <li><strong>2+</strong><span>Years learning and building</span></li>
+              <li><strong>8</strong><span>Creative projects explored</span></li>
+              <li><strong>100%</strong><span>Passion for innovation</span></li>
+            </ul>
+          </div>
+
+          <aside class="profile-card glass-card reveal">
+            <div class="avatar-ring">
+              <span>YG</span>
+            </div>
+            <h2>Georgy George</h2>
+            <p>Student, developer, game creator, and cybersecurity enthusiast.</p>
+            <div class="chip-row">
+              <span>Game Dev</span>
+              <span>Ethical Hacking</span>
+              <span>Python</span>
+              <span>Web</span>
+            </div>
+            <div class="fact-box">Open to student projects, creative builds, and learning-focused collaborations.</div>
+          </aside>
+        </section>
+      </header>
+
+      <main class="content-stack">
+        <section id="about" class="glass-card section reveal">
+          <p class="section-tag">About</p>
+          <div class="section-grid">
+            <article>
+              <h3>Who I am</h3>
+              <p>
+                I am a student developer who enjoys building interactive games, experimenting with
+                security concepts, and creating digital experiences that combine logic, creativity,
+                and real-world problem solving.
+              </p>
+            </article>
+            <article>
+              <h3>Why this works</h3>
+              <p>
+                This portfolio reflects my interest in design, technology, and experimentation,
+                blending a modern interface with a strong personal identity.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section id="skills" class="glass-card section reveal">
+          <p class="section-tag">Skills</p>
+          <div class="skills-grid">
+            <article class="skill-card glass-card small-card">
+              <h3>Game Dev</h3>
+              <p>Gameplay ideas, interactive systems, and polished project prototypes.</p>
+            </article>
+            <article class="skill-card glass-card small-card">
+              <h3>Cyber & Security</h3>
+              <p>Ethical hacking concepts, analysis, secure coding practices, and testing mindset.</p>
+            </article>
+            <article class="skill-card glass-card small-card">
+              <h3>Development</h3>
+              <p>Web projects, scripting, problem solving, and student-focused software experiments.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="glass-card section reveal">
+          <p class="section-tag">Featured work</p>
+          <div class="project-grid">
+            <article class="project-card glass-card">
+              <div class="project-badge">01</div>
+              <h3>Skybound Runner</h3>
+              <p>A fast-paced endless runner game concept with dynamic environments and score systems.</p>
+            </article>
+            <article class="project-card glass-card">
+              <div class="project-badge">02</div>
+              <h3>Secure Login Lab</h3>
+              <p>A mini security project focused on safe authentication, password handling, and awareness.</p>
+            </article>
+            <article class="project-card glass-card">
+              <div class="project-badge">03</div>
+              <h3>CodeCraft Portfolio</h3>
+              <p>A personal developer site that showcases projects, skills, and a modern visual identity.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="contact" class="glass-card section reveal contact-panel">
+          <p class="section-tag">Contact</p>
+          <div class="contact-grid">
+            <article>
+              <h3>Ready to create something standout?</h3>
+              <p>
+                If you want to collaborate on a game, build a web project, or discuss security ideas,
+                feel free to reach out.
+              </p>
+            </article>
+            <article class="contact-card glass-card">
+              <a href="mailto:georgygeorge23@gmail.com">georgygeorge23@gmail.com</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="parallax-layer layer-one" aria-hidden="true"></div>
+    <div class="parallax-layer layer-two" aria-hidden="true"></div>
+    <div class="parallax-layer layer-three" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
